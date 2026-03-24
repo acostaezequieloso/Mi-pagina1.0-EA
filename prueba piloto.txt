@@ -1,0 +1,78 @@
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio
+$ git init
+Initialized empty Git repository in C:/Users/ezequiel/Desktop/Mi Porfolio/.git/
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git add .
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git commti -m "Mi porfolio cero"
+git: 'commti' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git commit -m "Mi web desde cero"
+[master (root-commit) 989ec00] Mi web desde cero
+ 28 files changed, 1213 insertions(+)
+ create mode 100644 CSS/estilos.css
+ create mode 100644 img/.trashed-1768997038-IMG_20251222_090323670_HDR.jpg
+ create mode 100644 img/.trashed-1768997045-IMG_20251222_090137662.jpg
+ create mode 100644 img/.trashed-1768997047-IMG_20251222_090134933.jpg
+ create mode 100644 img/.trashed-1768997051-IMG_20251222_090131519.jpg
+ create mode 100644 img/.trashed-1768997053-IMG_20251222_090128476.jpg
+ create mode 100644 img/.trashed-1768997056-IMG_20251222_090022096_BURST000_COVER.jpg
+ create mode 100644 img/.trashed-1768997064-IMG_20251222_085837636.jpg
+ create mode 100644 img/.trashed-1768997239-IMG_20251222_090615920_HDR.jpg
+ create mode 100644 img/.trashed-1768997242-IMG_20251222_090556630.jpg
+ create mode 100644 img/.trashed-1768997244-IMG_20251222_090344720.jpg
+ create mode 100644 img/.trashed-1768997246-IMG_20251222_090332418.jpg
+ create mode 100644 img/.trashed-1768997336-IMG_20251222_090623124.jpg
+ create mode 100644 img/IMG_20251222_085852283.jpg
+ create mode 100644 img/IMG_20251222_090230083.jpg
+ create mode 100644 img/IMG_20251222_090316759.jpg
+ create mode 100644 img/IMG_20251222_090623124~2.jpg
+ create mode 100644 img/IMG_20251222_090808207_HDR.jpg
+ create mode 100644 img/IMG_20251222_090819404.jpg
+ create mode 100644 img/IMG_20251222_090837458.jpg
+ create mode 100644 img/VID_20231129_172953710.mp4
+ create mode 100644 img/VID_20231202_201306284.mp4
+ create mode 100644 img/VID_20231202_201356538.mp4
+ create mode 100644 img/programador-profesional-trabajando-hasta-tarde-en-la-oscura-oficina..jpg
+ create mode 100644 img/vista-de-un-animal-rinoceronte-con-partes-roboticas-futuristas.jpg
+ create mode 100644 index.html
+ create mode 100644 js/main.js
+ create mode 100644 prueba piloto.txt
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git push
+fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git remote add origin https://github.com/acostaezequieloso/Mi-pagina-EA-.git
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$ git push --set-upstream origin master
+Enumerating objects: 33, done.
+Counting objects: 100% (33/33), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (30/30), done.
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+Writing objects: 100% (33/33), 406.17 MiB | 5.06 MiB/s, done.
+Total 33 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+
+ezequiel@DESKTOP-O79HJOH MINGW64 ~/Desktop/Mi Porfolio (master)
+$
